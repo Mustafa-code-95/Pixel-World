@@ -20,5 +20,7 @@ def update():
         pixelmap.model = 'pixelworld5.obj'
     if held_keys['6']:
         pixelmap.model = 'pixelworld6.obj'
+    if held_keys['7']:
+        pixelmap.model = 'pixelworld7.obj'
 
 app.run()
